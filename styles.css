@@ -1,0 +1,249 @@
+/* Сброс стилей */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: #f6f6f7;
+  color: #222;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.site-header {
+  background-color: #fff;
+  padding: 15px 0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-header .logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #222;
+  text-decoration: none;
+}
+
+.site-nav {
+  margin-top: 10px;
+}
+
+.site-nav a {
+  color: #222;
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.site-nav a:hover {
+  color: #555;
+}
+
+.hero {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.lead {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+.btn {
+  background-color: #222;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #555;
+}
+
+.collections {
+  padding: 40px 0;
+}
+
+.collections h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.product {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.product img {
+  max-width: 100%;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.product h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.price {
+  color: #888;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.about, .contact {
+  background-color: #fff;
+  padding: 40px 15px;
+  border-radius: 8px;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+
+.about h2, .contact h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 20px 0;
+  background-color: #fff;
+  color: #777;
+  font-size: 0.9rem;
+  box-shadow: inset 0 1px 0 rgba(0,0,0,0.05);
+}
+.about, .contact {
+  background-color: #754341;
+  padding: 40px 20px;
+  margin-top: 40px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.about h2, .contact h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.about p, .contact p {
+  color: #ccc;
+  max-width: 600px;
+  margin: 0 auto 10px;
+}
+
+.contact a {
+  color: #eee;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  color: #bbb;
+}
+/* Шапка */
+.site-header {
+  background-color: #754341;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e9e3e3;
+  text-decoration: none;
+}
+
+.site-nav a {
+  color: #eee;
+  margin-left: 15px;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.site-nav a:hover {
+  color: #bbb;
+}
+
+/* Плавная прокрутка */
+html {
+  scroll-behavior: smooth;
+}
+.site-footer {
+  background-color: #1f1f1f;
+  color: #888;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+/* Адаптивность для планшетов и телефонов */
+@media (max-width: 768px) {
+  .products {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product {
+    max-width: 90%;
+  }
+
+  .site-header .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .site-nav {
+    margin-top: 10px;
+  }
+
+  .site-nav a {
+    display: inline-block;
+    margin: 5px 10px;
+  }
+}
